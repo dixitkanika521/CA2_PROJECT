@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Quiz Application</title>
+
+    <link rel="stylesheet" href="pro.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🎯 Smart Quiz</h1>
+            <p>Test Your HTML, CSS & JavaScript Knowledge</p>
+        </header>
+
+        <div class="quiz-info">
+            <div>
+                <span>Questions</span>
+                <h3>10</h3>
+            </div>
+
+            <div>
+                <span>Answered</span>
+                <h3 id="answered">0/10</h3>
+            </div>
+
+            <div>
+                <span>Status</span>
+                <h3 id="status">In Progress</h3>
+            </div>
+        </div>
+
+        <div class="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+
+        <p id="progress-text">0% Completed</p>
+
+        <main id="quiz-container">
+            <!-- Questions will be displayed here using JavaScript -->
+        </main>
+
+        <div class="buttons" id="quiz-buttons">
+            <button id="submit-btn" onclick="submitQuiz()">
+                Submit Quiz
+            </button>
+        </div>
+
+        <div id="result" class="result hidden">
+            <h2>Quiz Completed! 🎉</h2>
+
+            <h1 id="score">0/10</h1>
+
+            <p id="percentage"></p>
+
+            <h3 id="message"></h3>
+
+            <button onclick="restartQuiz()">
+                Restart Quiz ↻
+            </button>
+        </div>
+
+    </div>
+
+    <script src="pro.js"></script>
+
+</body>
+</html>
